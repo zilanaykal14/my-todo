@@ -1,0 +1,91 @@
+/* src/index.css */
+:root {
+  background-color: #0f172a;
+  color: white;
+  font-family: sans-serif;
+}
+
+body { margin: 0; padding: 20px; }
+
+.container { max-width: 1200px; margin: 0 auto; text-align: center; }
+
+h1 { font-size: 3rem; font-weight: 900; letter-spacing: -2px; margin-bottom: 40px; }
+h1 span { color: #38bdf8; }
+
+.input-container {
+  background: #1e293b;
+  padding: 10px;
+  border-radius: 20px;
+  display: flex;
+  max-width: 600px;
+  margin: 0 auto 50px auto;
+}
+
+.input-container input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  color: white;
+  padding: 15px;
+  outline: none;
+  font-size: 1rem;
+}
+
+.input-container button {
+  background: #0284c7;
+  color: white;
+  border: none;
+  padding: 10px 30px;
+  border-radius: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* KARTLARIN DİZİLDİĞİ YER (GRID) */
+.todo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+.todo-card {
+  border-radius: 40px;
+  padding: 30px;
+  min-height: 200px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  text-align: left;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+}
+
+.status-badge {
+  background: rgba(0,0,0,0.2);
+  padding: 5px 15px;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: bold;
+  width: fit-content;
+  margin-bottom: 20px;
+}
+
+.todo-text { font-size: 1.5rem; font-weight: bold; margin-bottom: 30px; }
+.completed { text-decoration: line-through; opacity: 0.5; }
+
+.card-footer {
+  display: flex;
+  gap: 15px;
+  border-top: 1px solid rgba(255,255,255,0.2);
+  padding-top: 20px;
+  align-items: center;
+}
+
+.btn-action { background: none; border: none; color: white; font-weight: bold; font-size: 11px; cursor: pointer; text-transform: uppercase; }
+.btn-complete { margin-left: auto; background: rgba(255,255,255,0.2); padding: 8px 15px; border-radius: 15px; }
+
+/* RENKLER */
+.bg-blue { background-color: #2563eb; }
+.bg-purple { background-color: #9333ea; }
+.bg-pink { background-color: #db2777; }
+.bg-green { background-color: #16a34a; }
+.bg-orange { background-color: #ea580c; }
